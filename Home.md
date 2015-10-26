@@ -1,4 +1,4 @@
-Machine Learning Schema Community Group
+# Machine Learning Schema Community Group
 
 **Mission statement**  
 ML-Schema is a collaborative, community effort with a mission to develop, maintain, and promote standard schemas for data mining and machine learning algorithms, datasets, and experiments.  
