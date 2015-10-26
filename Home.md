@@ -13,5 +13,11 @@ A targeted status for ML-Schema is: a community agreed schema as a basis for ont
 * Promote the use of this schema, including involving stakeholders like ML tool developers
 * Apply for funding (e.g. EU COST, UK Research Councils, Horizon2020 Coordination and Support Actions) to organize workshops, and for dissemination
 
-Sections:  
+**Guidelines**  
+* Open GitHub issues for any kind of discussion. Selected items will be discussed during telco's. For instance, see how this works for [schema.org](https://github.com/schemaorg/schemaorg/issues) 
+* Store all schema in [http://www.w3.org/TR/turtle/](TTL format). This you can load in Protege, Jena,... if you want to edit them locally.
+* Use the GitHub Wiki for information relevant to the group and users: https://github.com/ML-Schema/core/wiki
+* Include structure (inheritance, value bounds) so arrive at a non-ambiguous schema.
+
+**Sections**   
 * [Use cases](UseCases)
