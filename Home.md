@@ -19,9 +19,12 @@ A targeted status for ML-Schema is: a community agreed schema as a basis for ont
 * Use the GitHub Wiki for information relevant to the group and users: https://github.com/ML-Schema/core/wiki
 * Include structure (inheritance, value bounds) so arrive at a non-ambiguous schema.
 * We use namespace 'mls' and will register this at PURL asap.
-* We do a conference call on Hangout every two weeks, on Monday 13:30 - 14:30 (European time zone)
 * If there is an issue to discuss, first create a GitHub issue, and then label it as 'discuss in call'
 
+**Conference calls**  
+* We do a conference call on Hangout every two weeks, on Monday 13:30 - 14:30 (European time zone)
+* Next calls 2015: Nov 9, Nov 23, Dec 7, Dec 21
+* Next calls 2016: Jan 4, Jan 18, Feb 1, ...
 
 **Sections**   
 * [Use cases](UseCases)
