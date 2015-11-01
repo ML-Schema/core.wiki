@@ -2,8 +2,8 @@ ML-Schema — Machine Learning Schema — provides a model for expressing data m
 
 Term | OpenML | DMOP | OntoDM | Exposé | MEX
 --- | --- | --- | --- | --- | ---
-Task? | | | | |
-Algorithm? | | | | |
+Task? | | Task | | |
+Algorithm? | | Algorithm | | |
 Operator? | | Operator / AlgorithmImplementation | | |
 Operation? | | Operation / AlgorithmExecution | | |
 Data? | | Data | | |
