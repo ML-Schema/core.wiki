@@ -3,7 +3,9 @@ ML-Schema — Machine Learning Schema — provides a model for expressing data m
 ### Task?
 Property | Value
 --- | ---
-Description | A formal description of a process that needs to be completed (e.g. based on inputs and outputs)
+Description | A formal description of a process that needs to be completed (e.g. based on inputs and outputs). A Task is any piece of work that needs to be addressed in the data mining process. 
+Example Classes | Classification, Regression, Clustering, Feature Selection, Missing value imputation,...
+Example Individuals | Classification on Dataset Iris 
 OpenML | TaskType
 DMOP | DM-Task
 OntoDM | 
