@@ -45,7 +45,7 @@ DMOP: DM-Algorithm: An algorithm in general is a well defined sequence of steps 
 ### Implementation
 Property | Value
 --- | ---
-Description | An executable implementation of a machine learning algorithm, script, or workflow.
+Description | An executable implementation of a machine learning algorithm, script, or workflow. It is versioned, and sometimes belongs to a library (e.g. WEKA)
 Example Classes | Implementation
 Example Individuals | SVMlib, weka.J48, rapidminer.RandomForest
 OpenML | Flow / implementation
