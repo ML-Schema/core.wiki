@@ -72,11 +72,13 @@ MEX | This information is stored in mexcore:Execution (singly mexcore:SingleExec
 
 DMOP: DM-Operation: a process in which a DM-Operator is executed. Synonym: DM-OperatorExecution.
 
-### Data?
+### Data
 Property | Value
 --- | ---
 Description | ... This needs to be defined better. E.g. can it be a file, or a simple string?
-OpenML | Data (Dataset, Train-test splits, Predictions, Models, ...)
+Example Classes | Dataset, Train-test splits, Predictions
+Example Individuals | Iris
+OpenML | Data
 DMOP | DM-Data
 OntoDM | 
 Exposé | Information Content Entity (from BFO)
@@ -88,17 +90,18 @@ In the context of DMOP, DM-Data is the generic term that englobes different leve
 
 In MEX, it is possible to represent even each instance (mexcore:Example) and each feature (mexcore:Feature) of the dataset.
 
-### Hypothesis?
+### Model
 Property | Value
 --- | ---
-Description | ...
-OpenML | None
+Description | A generalization of a set of training data, able to predict values for unseen instances.
+Example Classes | Decision tree, Rule set, Clusterings, Pattern set, Bayesian Network, Neural net, Probability Distribution,...
+Example Individuals | Decision tree built on Iris
+OpenML | Model (subset of Data)
 DMOP | DM-Hypothesis (with main subclasses: DM-Model, DM-PatternSet)
 OntoDM | 
 Exposé | None
 MEX | None
 
-OpenML has 'studies' which can be about testing a specific hypothesis, but this is not formally specified
 
 DMOP: By Hypothesis we actually meant roughly ML models. We introduced the concept of a 'hypothesis' to differentiate ML models from pattern sets.
 DM-PatternSet: A pattern set, as opposed to a model which by definition has global coverage, is a set of local hypotheses, i.e. each applies to a limited region of the sample space.
