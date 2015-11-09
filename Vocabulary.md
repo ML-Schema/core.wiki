@@ -47,7 +47,7 @@ Property | Value
 --- | ---
 Description | An executable implementation of a machine learning algorithm, script, or workflow.
 Example Classes | Implementation
-Example Individuals | SVMlib
+Example Individuals | SVMlib, weka.J48, rapidminer.RandomForest
 OpenML | Flow / implementation
 DMOP | DM-Operator
 OntoDM | 
