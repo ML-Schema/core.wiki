@@ -59,39 +59,47 @@ Property | Value
 --- | ---
 Description | ... ? What is the difference with Process (see below)?
 OpenML |
-DMOP | Operation / AlgorithmExecution
+DMOP | DM-Operation 
 OntoDM | 
 Exposé |
 MEX | 
+
+DMOP: DM-Operation: a process in which a DM-Operator is executed. Synonym: DM-OperatorExecution.
 
 ### Data?
 Property | Value
 --- | ---
 Description | ... This needs to be defined better. E.g. can it be a file, or a simple string?
 OpenML | Data (Dataset, Train-test splits, Predictions, Models, ...)
-DMOP | Data
+DMOP | DM-Data
 OntoDM | 
 Exposé | Information Content Entity (from BFO)
 MEX | 
+
+DMOP: DM-Data: In SUMO, Data is defined as 'an item of factual information derived from measurement or research' [http://sigma.ontologyportal.org:4010/sigma/WordNet.jsp?word=data&POS=1]
+In IAO, Data is an alternative term for 'data item' =def 'an information content entity that is intended to be a truthful statement about something (modulo, e.g., measurement precision or other systematic errors) and is constructed/acquired by a method which reliably tends to produce (approximately) truthful statements.' [http://purl.obolibrary.org/obo/IAO_0000027]
+In the context of DMOP, DM-Data is the generic term that englobes different levels of granularity: data can be a whole dataset (one main table and possibly other tables), or only a table, or only a feature (column of a table), or only an instance (row of a table), or even a single feature-value pair.
 
 ### Hypothesis?
 Property | Value
 --- | ---
 Description | ...
 OpenML | None
-DMOP | Hypothesis / Generalization (With subclasses: Model, PatternSet)
+DMOP | DM-Hypothesis (with main subclasses: DM-Model, DM-PatternSet)
 OntoDM | 
 Exposé | None
 MEX | 
 
 OpenML has 'studies' which can be about testing a specific hypothesis, but this is not formally specified
 
+DMOP: DM-PatternSet: A pattern set, as opposed to a model which by definition has global coverage, is a set of local hypotheses, i.e. each applies to a limited region of the sample space.
+
 ### Workflow?
 Property | Value
 --- | ---
 Description | ...
 OpenML | Flow
-DMOP | Workflow (i.e., specification)
+DMOP | DM-Workflow (i.e., specification)
 OntoDM | 
 Exposé | None
 MEX | 
@@ -103,7 +111,7 @@ Property | Value
 --- | ---
 Description | ...
 OpenML | Run
-DMOP | Process (i.e., execution)
+DMOP | DM-Process (i.e., execution)
 OntoDM | 
 Exposé | AlgorithmApplication
 MEX | 
@@ -113,7 +121,7 @@ Property | Value
 --- | ---
 Description | generic informations of given experiment
 OpenML | Study
-DMOP | Experiment (i.e., something that resembles a bundle in PROV, e.g. `prov:Bundle`)
+DMOP | DM-Experiment (i.e., something that resembles a bundle in PROV, e.g. `prov:Bundle`)
 OntoDM | 
 Exposé | None
 MEX | 
@@ -123,7 +131,9 @@ Property | Value
 --- | ---
 Description | the performed measure(s) for given execution - What measures? Evaluation measures, distance measures, loss functions?
 OpenML | Function
-DMOP | 
+DMOP | HypothesisEvaluationMeasure
 OntoDM | 
 Exposé | Function
 MEX | 
+
+DMOP: there is a concept 'Measure' in DMOP, but it seems more broader than that. E.g. it has subclasses: ComputationalComplexityMeasure, HypothesisEvaluationMeasure, and ModelComplexityMeasure. 
