@@ -92,7 +92,8 @@ MEX |
 
 OpenML has 'studies' which can be about testing a specific hypothesis, but this is not formally specified
 
-DMOP: DM-PatternSet: A pattern set, as opposed to a model which by definition has global coverage, is a set of local hypotheses, i.e. each applies to a limited region of the sample space.
+DMOP: By Hypothesis we actually meant roughly ML models. We introduced the concept of a 'hypothesis' to differentiate ML models from pattern sets.
+DM-PatternSet: A pattern set, as opposed to a model which by definition has global coverage, is a set of local hypotheses, i.e. each applies to a limited region of the sample space.
 
 ### Workflow?
 Property | Value
