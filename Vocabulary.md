@@ -1,6 +1,6 @@
 ML-Schema — Machine Learning Schema — provides a model for expressing data mining and machine learning algorithms, datasets, and experiments. This section introduces the core of the ML-Schema model, namely the classes (types) that are used to represent the majority of the cases.
 
-### Task?
+### Task
 Property | Value
 --- | ---
 Description | A formal description of a process that needs to be completed (e.g. based on inputs and outputs). A Task is any piece of work that needs to be addressed in the data mining process. 
@@ -42,11 +42,11 @@ OpenML doesn't abstract over algorithms, it just has 'implementations'. We tried
 
 DMOP: DM-Algorithm: An algorithm in general is a well defined sequence of steps that specifies how to solve a problem or perform a task. It typically accepts an input and produces an output.  A DM algorithm is an algorithm that has been designed to perform any of the DM tasks, such as feature selection, missing value imputation, or modeling (or induction). The higher-level classes of the DM-Algorithm hierarchy correspond to DM-Task types. Immediately below are broad algorithm families or what data miners more commonly call paradigms or approaches. The Algorithm hierarchy bottoms out in individual algorithms such as CART, Lasso or ReliefF. A particular case of a DM algorithm is a Modeling (or Learning) algorithm, which is a well-defined procedure that takes data as input and produces output in the form of models or patterns. 
 
-### Operator?
+### Implementation
 Property | Value
 --- | ---
 Description | ...
-OpenML | Flow
+OpenML | Flow / implementation
 DMOP | DM-Operator
 OntoDM | 
 Exposé | AlgorithmImplementation
