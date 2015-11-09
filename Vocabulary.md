@@ -58,15 +58,17 @@ OpenML doesn't distinguish 'operators' and 'workflows', because the line is very
 
 DMOP: DM-Operator: a programmed, executable implementation of a DM-Algorithm.
 
-### Operation?
+### Process
 Property | Value
 --- | ---
-Description | ... ? What is the difference with Process (see below)?
-OpenML |
-DMOP | DM-Operation 
+Description | An execution of an implementation on a machine (computer). It is limited in time (has a start and end point), can be successful or failed.
+Example Classes | SimpleProcess
+Example Individuals | Process running SVMlib on Iris on Machine m on timestamp t
+OpenML | Run
+DMOP | DM-Process (i.e., execution)
 OntoDM | 
-Exposé |
-MEX | mexcore:Execution (singly mexcore:SingleExecution, collectively mexcore:OverallExecution)
+Exposé | AlgorithmApplication
+MEX | This information is stored in mexcore:Execution (singly mexcore:SingleExecution, collectively mexcore:OverallExecution)
 
 DMOP: DM-Operation: a process in which a DM-Operator is executed. Synonym: DM-OperatorExecution.
 
@@ -112,16 +114,6 @@ Exposé | None
 MEX | mexcore:ExperimentConfiguration
 
 See remark above about OpenML and flows
-
-### Process?
-Property | Value
---- | ---
-Description | ...
-OpenML | Run
-DMOP | DM-Process (i.e., execution)
-OntoDM | 
-Exposé | AlgorithmApplication
-MEX | This information is stored in mexcore:Execution
 
 ### Experiment?
 Property | Value
