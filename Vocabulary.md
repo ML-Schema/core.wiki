@@ -45,7 +45,9 @@ DMOP: DM-Algorithm: An algorithm in general is a well defined sequence of steps 
 ### Implementation
 Property | Value
 --- | ---
-Description | ...
+Description | An executable implementation of a machine learning algorithm, script, or workflow.
+Example Classes | Implementation
+Example Individuals | SVMlib
 OpenML | Flow / implementation
 DMOP | DM-Operator
 OntoDM | 
