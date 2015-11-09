@@ -49,7 +49,7 @@ Description | An executable implementation of a machine learning algorithm, scri
 Example Classes | Implementation
 Example Individuals | SVMlib, weka.J48, rapidminer.RandomForest
 OpenML | Flow / implementation
-DMOP | DM-Operator
+DMOP | DM-Operator / DM-Workflow
 OntoDM | 
 Exposé | AlgorithmImplementation
 MEX | mexalgo:Implementation
