@@ -8,7 +8,7 @@ OpenML | TaskType
 DMOP | DM-Task
 OntoDM | 
 Exposé | Objective
-MEX | 
+MEX | None
 
 OpenML differentiates a TaskType (e.g. classification) and Task instances. The tasktype defines which types of inputs are given (e.g. a dataset, train-test splits, optimization measures) and which outputs are expected (e.g. a model, predictions,...). A Task contains specific dataset, splits, etc... It can be seen as an individual as the class.
 
@@ -34,7 +34,7 @@ OpenML | None
 DMOP | DM-Algorithm
 OntoDM | 
 Exposé | Algorithm Specification
-MEX | 
+MEX | mexalgo:Algorithm
 
 OpenML doesn't abstract over algorithms, it just has 'implementations'. We tried this, but it is too hard to maintain: algorithms can be weird hybrids, and can behave differently based on a parameter setting (e.g. Bagged Trees and Random Forests, or gradient boosting and other types of boosting). You also need to look into the code to see what an algorithm is really doing, which is not always possible. Instead, to organize implementations, OpenML has 'tags', so that anybody can tag algorithms with certain keywords. Hence, hybrid algorithm can have multiple tags.
 
@@ -48,7 +48,7 @@ OpenML | Flow
 DMOP | DM-Operator
 OntoDM | 
 Exposé | AlgorithmImplementation
-MEX | 
+MEX | mexalgo:Implementation
 
 OpenML doesn't distinguish 'operators' and 'workflows', because the line is very blurry. Some algorithms have complex internal workflows. Also, many environments (R, Matlab,...) don't have the concept of operator. They just have function calls, which are part of scripts. Hence, in OpenML, everything is called a Flow, and everything is composite. A flow (algorithm) can have subcomponents (and they in turn can have subcomponents).
 
@@ -62,7 +62,7 @@ OpenML |
 DMOP | DM-Operation 
 OntoDM | 
 Exposé |
-MEX | 
+MEX | mexcore:Execution (singly mexcore:SingleExecution, collectively mexcore:OverallExecution)
 
 DMOP: DM-Operation: a process in which a DM-Operator is executed. Synonym: DM-OperatorExecution.
 
@@ -74,11 +74,13 @@ OpenML | Data (Dataset, Train-test splits, Predictions, Models, ...)
 DMOP | DM-Data
 OntoDM | 
 Exposé | Information Content Entity (from BFO)
-MEX | 
+MEX | mexcore:Dataset (as metadata)
 
 DMOP: DM-Data: In SUMO, Data is defined as 'an item of factual information derived from measurement or research' [http://sigma.ontologyportal.org:4010/sigma/WordNet.jsp?word=data&POS=1]
 In IAO, Data is an alternative term for 'data item' =def 'an information content entity that is intended to be a truthful statement about something (modulo, e.g., measurement precision or other systematic errors) and is constructed/acquired by a method which reliably tends to produce (approximately) truthful statements.' [http://purl.obolibrary.org/obo/IAO_0000027]
 In the context of DMOP, DM-Data is the generic term that englobes different levels of granularity: data can be a whole dataset (one main table and possibly other tables), or only a table, or only a feature (column of a table), or only an instance (row of a table), or even a single feature-value pair.
+
+In MEX, it is possible to represent even each instance (mexcore:Example) and each feature (mexcore:Feature) of the dataset.
 
 ### Hypothesis?
 Property | Value
@@ -88,7 +90,7 @@ OpenML | None
 DMOP | DM-Hypothesis (with main subclasses: DM-Model, DM-PatternSet)
 OntoDM | 
 Exposé | None
-MEX | 
+MEX | None
 
 OpenML has 'studies' which can be about testing a specific hypothesis, but this is not formally specified
 
@@ -103,7 +105,7 @@ OpenML | Flow
 DMOP | DM-Workflow (i.e., specification)
 OntoDM | 
 Exposé | None
-MEX | 
+MEX | mexcore:ExperimentConfiguration
 
 See remark above about OpenML and flows
 
@@ -115,7 +117,7 @@ OpenML | Run
 DMOP | DM-Process (i.e., execution)
 OntoDM | 
 Exposé | AlgorithmApplication
-MEX | 
+MEX | This information is stored in mexcore:Execution
 
 ### Experiment?
 Property | Value
@@ -125,7 +127,7 @@ OpenML | Study
 DMOP | DM-Experiment (i.e., something that resembles a bundle in PROV, e.g. `prov:Bundle`)
 OntoDM | 
 Exposé | None
-MEX | 
+MEX | mexcore:Experiment
 
 ### Measure?
 Property | Value
@@ -135,6 +137,6 @@ OpenML | Function
 DMOP | HypothesisEvaluationMeasure
 OntoDM | 
 Exposé | Function
-MEX | 
+MEX | mexperf:PerformanceMeasure
 
 DMOP: there is a concept 'Measure' in DMOP, but it seems more broader than that. E.g. it has subclasses: ComputationalComplexityMeasure, HypothesisEvaluationMeasure, and ModelComplexityMeasure. 
