@@ -10,7 +10,7 @@ OpenML | TaskType
 DMOP | DM-Task
 OntoDM | 
 Exposé | Objective
-MEX | None
+MEX | N/A
 
 OpenML differentiates a TaskType (e.g. classification) and Task instances. The tasktype defines which types of inputs are given (e.g. a dataset, train-test splits, optimization measures) and which outputs are expected (e.g. a model, predictions,...). A Task contains specific dataset, splits, etc... It can be seen as an individual as the class.
 
@@ -28,6 +28,17 @@ DM-Task
          PredictiveModelingTask
        PatternDiscoveryTask
 
+MEX: MEX has a higher level of abstraction, designed for representing ML executions and related metadata and not DM tasks. There are specific classes for representing specific **ML** standards. This information could be obtained from [Learning Problem](http://mex.aksw.org/mex-algo#LearningProblem) + [Learning Method](http://mex.aksw.org/mex-algo#LearningMethod) + [Algorithm Class](http://mex.aksw.org/mex-algo#AlgorithmClass) in a more concise level though.
+
+**Learning Problem**
+* e.g.: Association, Classification, Clustering, Metaheuristic, Regression, Summarization, ... 
+
+**Learning Method**
+* e.g.: Supervised Learning, Unsupervised Learning, Semi-supervised Learning, Reinforcement Learning, ...
+
+**Algorithm Class**
+* ANN, ILP, Bagging, Bayes Theory, Boosting, Clustering, Decision Trees, Genetic Algorithms, Logical Representations, Regression Functions, Rules, Support Vector Networks, ...
+
 ### Algorithm?
 Property | Value
 --- | ---
@@ -41,6 +52,8 @@ MEX | mexalgo:Algorithm
 OpenML doesn't abstract over algorithms, it just has 'implementations'. We tried this, but it is too hard to maintain: algorithms can be weird hybrids, and can behave differently based on a parameter setting (e.g. Bagged Trees and Random Forests, or gradient boosting and other types of boosting). You also need to look into the code to see what an algorithm is really doing, which is not always possible. Instead, to organize implementations, OpenML has 'tags', so that anybody can tag algorithms with certain keywords. Hence, hybrid algorithm can have multiple tags.
 
 DMOP: DM-Algorithm: An algorithm in general is a well defined sequence of steps that specifies how to solve a problem or perform a task. It typically accepts an input and produces an output.  A DM algorithm is an algorithm that has been designed to perform any of the DM tasks, such as feature selection, missing value imputation, or modeling (or induction). The higher-level classes of the DM-Algorithm hierarchy correspond to DM-Task types. Immediately below are broad algorithm families or what data miners more commonly call paradigms or approaches. The Algorithm hierarchy bottoms out in individual algorithms such as CART, Lasso or ReliefF. A particular case of a DM algorithm is a Modeling (or Learning) algorithm, which is a well-defined procedure that takes data as input and produces output in the form of models or patterns. 
+
+MEX: sharing the problem stated by OpenML, we label high levels of ML algorithms in [Algorithm](http://mex.aksw.org/mex-algo#Algorithm) class instead of specific algorithm characterisations. As much as more precise information is needed, related classes could be instantiated, such as [Learning Problem](http://mex.aksw.org/mex-algo#LearningProblem) + [Learning Method](http://mex.aksw.org/mex-algo#LearningMethod) + [Algorithm Class](http://mex.aksw.org/mex-algo#AlgorithmClass) + [Implementation](http://mex.aksw.org/mex-algo#Implementation). The _#tag_ component looks like an interesting solution and will be implemented in the next release as well.
 
 ### Implementation
 Property | Value
@@ -57,6 +70,8 @@ MEX | mexalgo:Implementation
 OpenML doesn't distinguish 'operators' and 'workflows', because the line is very blurry. Some algorithms have complex internal workflows. Also, many environments (R, Matlab,...) don't have the concept of operator. They just have function calls, which are part of scripts. Hence, in OpenML, everything is called a Flow, and everything is composite. A flow (algorithm) can have subcomponents (and they in turn can have subcomponents).
 
 DMOP: DM-Operator: a programmed, executable implementation of a DM-Algorithm.
+
+MEX: Implementation in MEX is meant to represent the **Software Implementation** and has no link to the algorithm itself. Examples are Weka, SPSS, Octave, DL-Learner.
 
 ### Process
 Property | Value
