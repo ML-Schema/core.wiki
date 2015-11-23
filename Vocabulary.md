@@ -108,9 +108,9 @@ In MEX, it is possible to represent even each instance (mexcore:Example) and eac
 ### ModelRepresentation
 Property | Value
 --- | ---
-Description | A representation of a model that can be stored as a file. It needs to be loaded by a program in order to predict.
+Description | A representation (serialization) of a model that can be stored as a file. It needs to be loaded by a program in order to predict.
 Example Classes | WEKA.Classifier,...
-Example Individuals | A description of a decision tree built on Iris
+Example Individuals | A description of a decision tree built on Iris as a .model file
 OpenML | Model (subset of Data)
 DMOP | 
 OntoDM | 
