@@ -105,13 +105,30 @@ In the context of DMOP, DM-Data is the generic term that englobes different leve
 
 In MEX, it is possible to represent even each instance (mexcore:Example) and each feature (mexcore:Feature) of the dataset.
 
+### ModelRepresentation
+Property | Value
+--- | ---
+Description | A representation of a model that can be stored as a file. It needs to be loaded by a program in order to predict.
+Example Classes | WEKA.Classifier,...
+Example Individuals | A description of a decision tree built on Iris
+OpenML | Model (subset of Data)
+DMOP | 
+OntoDM | 
+Exposé | None
+MEX | None
+
+
+DMOP: By Hypothesis we actually meant roughly ML models. We introduced the concept of a 'hypothesis' to differentiate ML models from pattern sets.
+DM-PatternSet: A pattern set, as opposed to a model which by definition has global coverage, is a set of local hypotheses, i.e. each applies to a limited region of the sample space.
+
+
 ### Model
 Property | Value
 --- | ---
-Description | A generalization of a set of training data, able to predict values for unseen instances.
+Description | A generalization of a set of training data, a process, able to predict values for unseen instances.
 Example Classes | Decision tree, Rule set, Clusterings, Pattern set, Bayesian Network, Neural net, Probability Distribution,...
 Example Individuals | Decision tree built on Iris
-OpenML | Model (subset of Data)
+OpenML | None
 DMOP | DM-Hypothesis (with main subclasses: DM-Model, DM-PatternSet)
 OntoDM | 
 Exposé | None
