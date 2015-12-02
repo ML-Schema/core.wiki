@@ -8,8 +8,8 @@ You can do this from the perspective of your favourite machine learning environm
 In enough detail so that anyone else can repeat the same thing and has all relevant information.
 Mention the *core* concepts that you need. Optionally, also state their relations (useful for later).
 
-# MEX Example can be found [here](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema)
-* iris-mex-output.ttl => mex file (metadata)
-* iris-weka-output.txt => weka output
-* iris.arff => dataset
-* j48-iris.model => model file
+### MEX Example 
+* [iris-mex-output.ttl => mex file (metadata)](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris-mex-output.ttl)
+* [iris-weka-output.txt => weka output](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris-weka-output.txt)
+* [iris.arff => dataset](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris.arff)
+* [j48-iris.model => model file](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/j48-iris.model)
