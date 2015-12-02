@@ -7,3 +7,9 @@ Create a representation of a simple machine learning modelling process, i.e.
 You can do this from the perspective of your favourite machine learning environment, but don't overspecialize.
 In enough detail so that anyone else can repeat the same thing and has all relevant information.
 Mention the *core* concepts that you need. Optionally, also state their relations (useful for later).
+
+# MEX Example can be found [here](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema)
+* iris-mex-output.ttl => mex file (metadata)
+* iris-weka-output.txt => weka output
+* iris.arff => dataset
+* j48-iris.model => model file
