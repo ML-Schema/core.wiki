@@ -31,7 +31,7 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 ##### Representation of ML-Schema-Example1 (SVM) using ML-Schema terms:
 **1. Level of Specification:**
 
-* //Samples/data/Golf->mls:Data
+* //Samples/data/Golf->`mls:Data`
 * //Local Repository/processes/ML-Schema-Example1->`mls:Workflow`
 * Retrieve Golf -> `mls:Implementation`
 * Select Attributes ->` mls:Implementation`
