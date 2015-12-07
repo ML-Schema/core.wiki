@@ -37,7 +37,8 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 * Select Attributes ->` mls:Implementation`
 * SVM ->` mls:Implementation`
 * Store ->`mls:Implementation`
-* SVM.model->`mls:Model`
+
 
 **2. Level of execution:**
+* SVM.model->`mls:Model`
 * golfModelSerialization->`mls:ModelRepresentation`
