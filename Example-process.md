@@ -16,6 +16,6 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 
 
 ### ML Schema - RapidMiner Examples
-# ML-Schema-Example1 (SVM)
+#### ML-Schema-Example1 (SVM)
 
  
