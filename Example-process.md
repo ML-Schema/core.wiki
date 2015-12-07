@@ -42,3 +42,7 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 **2. Level of execution:**
 * SVM.model->`mls:Model`
 * golfModelSerialization->`mls:ModelRepresentation`
+
+##### Example of representation with OntoDM terms
+*I plan to update this with a more detailed picture. The current one is just for the sake of a discussion*
+[Example representation with OntoDM terms](https://www.dropbox.com/s/08gb2wllrbsq2dh/exampleMLSchema.png?dl=0)
