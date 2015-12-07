@@ -17,12 +17,28 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 
 ### ML Schema - RapidMiner Examples
 ##### ML-Schema-Example1 (SVM)
-Workflow
+* Workflow
  ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-RapidMiner-SVMsimpleprocess.png)
-Model
+* Model
  ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-RapidMiner-SVMmodel.png)
-ModelRepresentation 
+* ModelRepresentation 
  ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-ModelRepresentation.png)
 
-Workflow representation in XML
+* Workflow representation in XML
 [RapidMiner workflow in XML](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1.rmp)
+
+Representation using ML-Schema terms:
+1. Level of Specification:
+
+* //Samples/data/Golf->mls:Data
+* //Local Repository/processes/ML-Schema-Example1->mls:Workflow
+
+* Retrieve Golf -> mls:Implementation
+* Select Attributes -> mls:Implementation
+* SVM -> mls:Implementation
+* Store ->mls:Implementation
+
+* SVM.model->mls:Model
+
+2. Level of execution:
+* golfModelSerialization->mls:ModelRepresentation
