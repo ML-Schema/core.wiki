@@ -13,3 +13,9 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 * [iris-weka-output.txt => weka output](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris-weka-output.txt)
 * [iris.arff => dataset](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris.arff)
 * [j48-iris.model => model file](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/j48-iris.model)
+
+
+### ML Schema - RapidMiner Examples
+# ML-Schema-Example1 (SVM)
+
+ 
