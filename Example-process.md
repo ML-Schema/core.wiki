@@ -27,8 +27,8 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 * Workflow representation in XML
 [RapidMiner workflow in XML](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1.rmp)
 
-Representation using ML-Schema terms:
-1. Level of Specification:
+##### Representation of ML-Schema-Example1 (SVM) using ML-Schema terms:
+**1. Level of Specification:**
 
 * //Samples/data/Golf->mls:Data
 * //Local Repository/processes/ML-Schema-Example1->mls:Workflow
@@ -40,5 +40,5 @@ Representation using ML-Schema terms:
 
 * SVM.model->mls:Model
 
-2. Level of execution:
+**2. Level of execution:**
 * golfModelSerialization->mls:ModelRepresentation
