@@ -8,7 +8,7 @@ Example Classes | Classification, Regression, Clustering, Feature Selection, Mis
 Example Individuals | Classification on Dataset Iris 
 OpenML | TaskType
 DMOP | DM-Task
-OntoDM | 
+OntoDM | "Data Mining Task"
 Exposé | Objective
 MEX | N/A
 
@@ -27,6 +27,10 @@ DM-Task
          DescriptiveModelingTask
          PredictiveModelingTask
        PatternDiscoveryTask
+
+OntoDM: OntoDM defines a data mining task as an objective specification that specifies the objective that a data mining algorithm needs to achieve when executed on a dataset to produce as output a generalization. It is represented as a subclass of the IAO: objective specification class, where objective specification is a directive information entity that describes and intended process endpoint. The data mining task is directly dependent of the datatypes of the data examples on which the task is defined, and is included directly in the task representations. This allows us to represent tasks defined on arbitrarily complex datatypes. The definition of data mining algorithm and generalizations is strongly dependent on the task definition.
+
+OntoDM contains a taxonomy of data mining tasks. At the first level, we differentiate between four major task classes: predictive modelling task, pattern discovery task, clustering task, and probability distribution estimation task. Predictive modelling task is worked out in more detail. Since, a predictive modeling task is defined on a pair of datatypes (one describing the part of the data example on the descriptive side and the other describing the part of the data example on the target/output side), we differentiate between primitive output prediction tasks (that include among others the traditional ML tasks such as classification and regression) and structured output prediction tasks (that include among others tasks such as multi-label classification, multi-target prediction, hierarchical multi-label classification).
 
 MEX: MEX has a higher level of abstraction, designed for representing ML executions and related metadata and not DM tasks. There are specific classes for representing specific **ML** standards. This information could be obtained from [Learning Problem](http://mex.aksw.org/mex-algo#LearningProblem) + [Learning Method](http://mex.aksw.org/mex-algo#LearningMethod) + [Algorithm Class](http://mex.aksw.org/mex-algo#AlgorithmClass) in a more concise level though.
 
