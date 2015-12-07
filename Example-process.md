@@ -17,5 +17,12 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 
 ### ML Schema - RapidMiner Examples
 ##### ML-Schema-Example1 (SVM)
+Workflow
+ ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-RapidMiner-SVMsimpleprocess.png)
+Model
+ ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-RapidMiner-SVMmodel.png)
+ModelRepresentation 
+ ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-ModelRepresentation.png)
 
- 
+Workflow representation in XML
+[RapidMiner workflow in XML](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1.rmp)
