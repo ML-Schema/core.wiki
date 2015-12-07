@@ -20,6 +20,7 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 * Workflow
  ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-RapidMiner-SVMsimpleprocess.png)
 * Model
+
  ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-RapidMiner-SVMmodel.png)
 * ModelRepresentation 
  ![](http://www.cs.put.poznan.pl/alawrynowicz/ML-Schema-Example1-ModelRepresentation.png)
@@ -31,14 +32,12 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 **1. Level of Specification:**
 
 * //Samples/data/Golf->mls:Data
-* //Local Repository/processes/ML-Schema-Example1->mls:Workflow
-
-* Retrieve Golf -> mls:Implementation
-* Select Attributes -> mls:Implementation
-* SVM -> mls:Implementation
-* Store ->mls:Implementation
-
-* SVM.model->mls:Model
+* //Local Repository/processes/ML-Schema-Example1->`mls:Workflow`
+* Retrieve Golf -> `mls:Implementation`
+* Select Attributes ->` mls:Implementation`
+* SVM ->` mls:Implementation`
+* Store ->`mls:Implementation`
+* SVM.model->`mls:Model`
 
 **2. Level of execution:**
-* golfModelSerialization->mls:ModelRepresentation
+* golfModelSerialization->`mls:ModelRepresentation`
