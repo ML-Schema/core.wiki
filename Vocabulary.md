@@ -84,14 +84,26 @@ Example Classes | Implementation
 Example Individuals | SVMlib, weka.J48, rapidminer.RandomForest
 OpenML | Flow / implementation
 DMOP | DM-Operator / DM-Workflow
-OntoDM | 
+OntoDM | "Data mining algorithm implementation"
 Exposé | AlgorithmImplementation
 MEX | mexalgo:Implementation
 
+##### OpenML
 OpenML doesn't distinguish 'operators' and 'workflows', because the line is very blurry. Some algorithms have complex internal workflows. Also, many environments (R, Matlab,...) don't have the concept of operator. They just have function calls, which are part of scripts. Hence, in OpenML, everything is called a Flow, and everything is composite. A flow (algorithm) can have subcomponents (and they in turn can have subcomponents).
 
+##### DMOP
 DMOP: DM-Operator: a programmed, executable implementation of a DM-Algorithm.
 
+##### OntoDM
+In OntoDM, we represent a data mining algorithm implementation as a subclass of OBI: plan and is a concretization of a data mining algorithm. Data mining algorithms have as qualities parameters that are described by a parameter specification. A parameter is a quality of an algorithm implementation,and it refers the data provided as input to the algorithm implementation that influences the flow of the execution of algorithm realized by a data mining operator that has information about the specific parameter setting used in the execution process.
+
+data mining algorithm implementation _is-concretization-of_ data mining algorithm
+
+data mining algorithm implementation _has-quality_ parameter
+
+paremeter specification _is-about_ parameter
+
+##### MEX
 MEX: Implementation in MEX is meant to represent the **Software Implementation** and has no link to the algorithm itself. Examples are Weka, SPSS, Octave, DL-Learner.
 
 ### Process
@@ -102,11 +114,26 @@ Example Classes | SimpleProcess
 Example Individuals | Process running SVMlib on Iris on Machine m on timestamp t
 OpenML | Run
 DMOP | DM-Process (i.e., execution)
-OntoDM | 
+OntoDM | "Data mining algorithm execution"
 Exposé | AlgorithmApplication
 MEX | This information is stored in mexcore:Execution (singly mexcore:SingleExecution, collectively mexcore:OverallExecution)
 
+##### DMOP
 DMOP: DM-Operation: a process in which a DM-Operator is executed. Synonym: DM-OperatorExecution.
+
+##### OntoDM
+In OntoDM, we represent a data mining algorithm execution as subclass of SWO:information processing, which is an OBI:planned process. Planned processes realize a plan which is a concretization of a plan specification. In that sense, data mining algorithm execution realize a data mining algorithm implementation which is a concretization of a data mining algorithm specification. It is characterized by its 
+
+data mining algorithm execution _achieves-planned-objective_ data mining task
+
+data mining algorithm execution _has-specified-input_ DM-dataset
+
+data mining algorithm execution _has-specified-output_ generalization
+
+data mining algorithm execution _realizes_ data mining operator
+
+data mining operator role-of data mining algorithm implementation
+
 
 ### Data
 Property | Value
