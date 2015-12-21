@@ -8,6 +8,29 @@ You can do this from the perspective of your favourite machine learning environm
 In enough detail so that anyone else can repeat the same thing and has all relevant information.
 Mention the *core* concepts that you need. Optionally, also state their relations (useful for later).
 
+### OpenML Example
+OpenML starts out by creating a task (e.g. Classification in dataset Iris):  
+http://www.openml.org/api_new/v1/task/59 (You need to log in on OpenML.org first.)
+It also automatically gets a webpage: http://www.openml.org/t/59
+
+The task contains the dataset, which is described as follows: http://www.openml.org/api_new/v1/data/61  
+Webpage: http://www.openml.org/d/61
+
+You can then upload any algorithm, like this: http://www.openml.org/api_new/v1/flow/1720  
+Webpage: http://www.openml.org/f/1720
+
+An example run (J48 on iris):  
+Webpage: http://www.openml.org/r/501579  
+XML description: http://openml.org/data/download/1745358/weka_generated_run7769371227014322202.xml
+
+A run can also include the (instance-level) predictions:  
+http://openml.org/data/download/1745359/weka_generated_predictions5123198195447015004.arff
+
+And the model (serialized and/or human-readable):  
+http://openml.org/data/download/1745360/WekaSerialized_weka.classifiers.trees.J487848219619191034547.model  
+http://openml.org/data/download/1745361/WekaModel_weka.classifiers.trees.J481306807653080981411.model
+
+
 ### MEX Example 
 * [iris-mex-output.ttl => mex file (metadata)](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris-mex-output.ttl)
 * [iris-weka-output.txt => weka output](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris-weka-output.txt)
@@ -51,3 +74,4 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 ### Example of representation with OntoDM terms
 *I plan to update this with a more detailed picture. The current one is just for the sake of a discussion*
 [Example representation with OntoDM terms](https://www.dropbox.com/s/08gb2wllrbsq2dh/exampleMLSchema.png?dl=0)
+
