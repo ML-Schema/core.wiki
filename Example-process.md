@@ -43,6 +43,10 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 * SVM.model->`mls:Model`
 * golfModelSerialization->`mls:ModelRepresentation`
 
+### DMOP Example 
+##### Example machine learning experiment annotated with DMOP (v5.3) terms
+  
+
 ### Example of representation with OntoDM terms
 *I plan to update this with a more detailed picture. The current one is just for the sake of a discussion*
 [Example representation with OntoDM terms](https://www.dropbox.com/s/08gb2wllrbsq2dh/exampleMLSchema.png?dl=0)
