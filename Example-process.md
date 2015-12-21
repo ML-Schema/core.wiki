@@ -45,7 +45,8 @@ Mention the *core* concepts that you need. Optionally, also state their relation
 
 ### DMOP Example 
 ##### Example machine learning experiment annotated with DMOP (v5.3) terms
-[dmop-dmexperiment-iris.ttl](DMOP: DM-Experiment SandBox Iris *.ttl)  
+ 
+[DMOP DM-Experiment Sandbox (Iris)](https://github.com/ML-Schema/core/blob/master/dmop-dmexperiment-iris.ttl)
 
 ### Example of representation with OntoDM terms
 *I plan to update this with a more detailed picture. The current one is just for the sake of a discussion*
