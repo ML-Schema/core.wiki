@@ -80,8 +80,8 @@ MEX: sharing the problem stated by OpenML, we label high levels of ML algorithms
 Property | Value
 --- | ---
 Description | An executable implementation of a machine learning algorithm, script, or workflow. It is versioned, and sometimes belongs to a library (e.g. WEKA)
-Example Classes | Implementation
-Example Individuals | SVMlib, weka.J48, rapidminer.RandomForest
+Example Classes | LearnerImplementation, DataProcessingImplementation, EvaluationProcedureImplementation
+Example Individuals | SVMlib, weka.J48, rapidminer.RandomForest, weka.evaluation.CrossValidation, weka.attributeSelection.GainRatioAttributeEval
 OpenML | Flow / implementation
 DMOP | DM-Operator / DM-Workflow
 OntoDM | "Data mining algorithm implementation"
@@ -292,7 +292,5 @@ DMOP | HypothesisEvaluationMeasure
 OntoDM | 
 Exposé | Function
 MEX | mexperf:PerformanceMeasure
-
-
 
 DMOP: there is a concept 'Measure' in DMOP, but it seems more broader than that. E.g. it has subclasses: ComputationalComplexityMeasure, HypothesisEvaluationMeasure, and ModelComplexityMeasure. 
