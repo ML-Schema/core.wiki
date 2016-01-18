@@ -281,14 +281,18 @@ OntoDM |
 Exposé | None
 MEX | mexcore:Experiment
 
-### Measure?
+### EvaluationMeasure
 Property | Value
 --- | ---
-Description | the performed measure(s) for given execution - What measures? Evaluation measures, distance measures, loss functions?
-OpenML | Function
+Description | A measure to evaluate the performance of a model.
+Example Classes | ClassificationMeasure, RegressionMeasure, ClusteringMeasure, RuntimeMeasure...
+Example Individuals | Predictive_accuracy, root_mean_squared_error, inter_cluster_variance, cputime_training_milliseconds
+OpenML | EvaluationMeasure
 DMOP | HypothesisEvaluationMeasure
 OntoDM | 
 Exposé | Function
 MEX | mexperf:PerformanceMeasure
+
+
 
 DMOP: there is a concept 'Measure' in DMOP, but it seems more broader than that. E.g. it has subclasses: ComputationalComplexityMeasure, HypothesisEvaluationMeasure, and ModelComplexityMeasure. 
