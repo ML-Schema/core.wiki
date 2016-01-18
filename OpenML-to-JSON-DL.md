@@ -2,10 +2,10 @@ This page is meant to keep track of how we can automatically export datasets, ta
 
 ## JSON Export
 JSON export is now possible by simply adding '/json' to API calls. When you are logged in in OpenML, you can load the following in the same session:
-Get a dataset: http://www.openml.org/api_new/v1/json/data/61
-Get a task: http://www.openml.org/api_new/v1/json/task/59
-Get an implementation: http://www.openml.org/api_new/v1/json/flow/1720
-Get a run: http://www.openml.org/api_new/v1/json/run/501579
+* Get a dataset: http://www.openml.org/api_new/v1/json/data/61
+* Get a task: http://www.openml.org/api_new/v1/json/task/59
+* Get an implementation: http://www.openml.org/api_new/v1/json/flow/1720
+* Get a run: http://www.openml.org/api_new/v1/json/run/501579
 
 ## JSON-DL Export
 ### Run (still drafting)
