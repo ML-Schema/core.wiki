@@ -32,10 +32,10 @@ http://openml.org/data/download/1745361/WekaModel_weka.classifiers.trees.J481306
 
 
 ### MEX Example 
-* [iris-mex-output.ttl => mex file (metadata)](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris-mex-output.ttl)
-* [iris-weka-output.txt => weka output](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris-weka-output.txt)
-* [iris.arff => dataset](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/iris.arff)
-* [j48-iris.model => model file](https://github.com/AKSW/mexproject/tree/master/proof/w3c-mlschema/j48-iris.model)
+* [iris-mex-output.ttl => mex file (metadata)](https://github.com/AKSW/mexproject/tree/master/metafiles/w3c-mlschema/iris-mex-output.ttl)
+* [iris-weka-output.txt => weka output](https://github.com/AKSW/mexproject/tree/master/metafiles/w3c-mlschema/iris-weka-output.txt)
+* [iris.arff => dataset](https://github.com/AKSW/mexproject/tree/master/metafiles/w3c-mlschema/iris.arff)
+* [j48-iris.model => model file](https://github.com/AKSW/mexproject/tree/master/metafiles/w3c-mlschema/j48-iris.model)
 
 
 ### ML Schema - RapidMiner Examples
