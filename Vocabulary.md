@@ -258,8 +258,9 @@ see under Model representation.
 ### Experiment
 Property | Value
 --- | ---
-Description | A collection of run to test a specific hypothesis.
+Description | A collection of run to test a specific hypothesis or learn something.
 Classes | GeneralExperiment, DesignedExperiment, BenchmarkStudy
+Individuals | Specific collections of runs.
 OpenML | Study?
 DMOP | DM-Experiment (i.e., something that resembles a bundle in PROV, e.g. `prov:Bundle`)
 OntoDM | 
