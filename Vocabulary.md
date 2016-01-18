@@ -118,7 +118,7 @@ OntoDM | "parameter"
 Exposé | ParameterImplementation
 MEX | mexalgo:HyperParameter
 
-### Process
+### Run
 Property | Value
 --- | ---
 Description | An execution of an implementation on a machine (computer). It is limited in time (has a start and end point), can be successful or failed.
