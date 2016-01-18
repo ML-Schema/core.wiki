@@ -109,14 +109,14 @@ MEX: Implementation in MEX is meant to represent the **Software Implementation**
 ### HyperParameter
 Property | Value
 --- | ---
-Description | An parameter of an implementation (e.g. C, the complexity parameter, in weka.SMO)
+Description | A prior parameter of an implementation (e.g. C, the complexity parameter, in weka.SMO)
 Example Classes | HyperParameter
 Example Individuals | weka.SMO_C, weka.J48_M, rapidminer.RandomForest_number_of_trees
 OpenML | Parameter
 DMOP | OperatorParameter
 OntoDM | "parameter"
 Exposé | ParameterImplementation
-MEX | mexalgo:HyperParameter
+MEX | mexalgo:AlgorithmParameter (mexalgo:HyperParameter under proposal)
 
 ### Run
 Property | Value
