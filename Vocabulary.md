@@ -281,7 +281,7 @@ MEX | mexperf:PerformanceMeasure
 DMOP: there is a concept 'Measure' in DMOP, but it seems more broader than that. E.g. it has subclasses: ComputationalComplexityMeasure, HypothesisEvaluationMeasure, and ModelComplexityMeasure. 
 
 
-### EliminatedConcepts
+## EliminatedConcepts
 Concepts that we probably don't need
 
 ### Workflow?
