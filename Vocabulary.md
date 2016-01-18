@@ -254,22 +254,7 @@ DM-PatternSet: A pattern set, as opposed to a model which by definition has glob
 
 ##### OntoDM
 see under Model representation.
-~~
-### Workflow?
-Property | Value
---- | ---
-Description | ...
-OpenML | Flow
-DMOP | DM-Workflow (i.e., specification)
-OntoDM | 'data mining workflow'
-Exposé | None
-MEX | mexcore:ExperimentConfiguration
 
-See remark above about OpenML and flows
-~~
-##### OntoDM
-In OntoDM, we represent data mining workflows in three aspects: data mining scenario (as a specification of the workflow),
-data mining workflow (as an implementation), and data mining workflow execution (as an process). In OntoDM-core, a data mining scenario is an extension of the OBI class protocol. It includes as parts other information entities such as: title of scenario, scenario description, author of scenario, and document. From the protocol class it also inherits as parts objective specification and action specification. A data mining workflow is a concretization of a data mining scenario, and extends the plan entity (defined by OBI). Finally, a data mining workflow is realized (executed) through a data mining workflow execution process.
 
 ### Experiment?
 Property | Value
@@ -294,3 +279,23 @@ Exposé | Function
 MEX | mexperf:PerformanceMeasure
 
 DMOP: there is a concept 'Measure' in DMOP, but it seems more broader than that. E.g. it has subclasses: ComputationalComplexityMeasure, HypothesisEvaluationMeasure, and ModelComplexityMeasure. 
+
+
+### EliminatedConcepts
+Concepts that we probably don't need
+
+### Workflow?
+Property | Value
+--- | ---
+Description | ...
+OpenML | Flow
+DMOP | DM-Workflow (i.e., specification)
+OntoDM | 'data mining workflow'
+Exposé | None
+MEX | mexcore:ExperimentConfiguration
+
+See remark above about OpenML and flows
+
+##### OntoDM
+In OntoDM, we represent data mining workflows in three aspects: data mining scenario (as a specification of the workflow),
+data mining workflow (as an implementation), and data mining workflow execution (as an process). In OntoDM-core, a data mining scenario is an extension of the OBI class protocol. It includes as parts other information entities such as: title of scenario, scenario description, author of scenario, and document. From the protocol class it also inherits as parts objective specification and action specification. A data mining workflow is a concretization of a data mining scenario, and extends the plan entity (defined by OBI). Finally, a data mining workflow is realized (executed) through a data mining workflow execution process.
