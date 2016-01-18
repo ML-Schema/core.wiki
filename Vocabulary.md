@@ -106,6 +106,18 @@ In OntoDM, we represent a data mining algorithm implementation as a subclass of 
 ##### MEX
 MEX: Implementation in MEX is meant to represent the **Software Implementation** and has no link to the algorithm itself. Examples are Weka, SPSS, Octave, DL-Learner.
 
+### HyperParameter
+Property | Value
+--- | ---
+Description | An parameter of an implementation (e.g. C, the complexity parameter, in weka.SMO)
+Example Classes | HyperParameter
+Example Individuals | weka.SMO_C, weka.J48_M, rapidminer.RandomForest_number_of_trees
+OpenML | Parameter
+DMOP | OperatorParameter
+OntoDM | "parameter"
+Exposé | ParameterImplementation
+MEX | mexalgo:HyperParameter
+
 ### Process
 Property | Value
 --- | ---
