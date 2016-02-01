@@ -261,7 +261,7 @@ Property | Value
 Description | A collection of runs that belong together to do some kind of analysis on its results. This analysis can be general or very specific (e.g. an hypothesis test). Can be linked to files, data, that belong to it.
 Example Classes | BenchmarkStudy
 Individuals | Specific collections of runs
-OpenML | Study?
+OpenML | Study
 DMOP | DM-Experiment (i.e., something that resembles a bundle in PROV, e.g. `prov:Bundle`)
 OntoDM | 
 Exposé | None
