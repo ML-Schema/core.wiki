@@ -23,8 +23,7 @@ A targeted status for ML-Schema is: a community agreed schema as a basis for ont
 
 **Conference calls**  
 * We do a conference call on Hangout every two weeks, on Monday 13:30 - 14:30 (European time zone)
-* Next calls 2015: Nov 9, Nov 23, Dec 7, Dec 21
-* Next calls 2016: Jan 4, Jan 18, Feb 1, ...
+* Next calls 2016: Feb 1, Feb 15, Feb 29, ...
 
 **Sections**   
 * [Use cases](UseCases)
