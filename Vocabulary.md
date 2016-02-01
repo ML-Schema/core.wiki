@@ -10,7 +10,7 @@ OpenML | TaskType
 DMOP | DM-Task
 OntoDM | "Data Mining Task"
 Exposé | Objective
-MEX | N/A
+MEX | The closest concept is `mexcore:ExperimentConfiguration`
 
 ##### OpenML
 OpenML differentiates a TaskType (e.g. classification) and Task instances. The tasktype defines which types of inputs are given (e.g. a dataset, train-test splits, optimization measures) and which outputs are expected (e.g. a model, predictions,...). A Task contains specific dataset, splits, etc... It can be seen as an individual as the class.
@@ -46,6 +46,8 @@ MEX has a higher level of abstraction, designed for representing ML executions a
 
 **Algorithm Class**
 * ANN, ILP, Bagging, Bayes Theory, Boosting, Clustering, Decision Trees, Genetic Algorithms, Logical Representations, Regression Functions, Rules, Support Vector Networks, ...
+
+EDIT: As an `:ExperimentConfiguration` may have many `:Execution`s and an `:Experiment` may have many `:ExperimentConfiguration`s, these could be aligned to a `mls:Task`.
 
 ### Algorithm?
 Property | Value
@@ -265,12 +267,11 @@ OpenML | Study
 DMOP | DM-Experiment (i.e., something that resembles a bundle in PROV, e.g. `prov:Bundle`)
 OntoDM | 
 Exposé | None
-MEX | mexcore:Experiment
+MEX | `mexcore:Experiment`
 
 Note: Do we need a separate concept for a more general study, a collection of experiments meant for understanding, not always the test a hypothesis...
 
-mexcore:Experiment is like an OpenML Study
-MEX | mexcore:ExperimentConfiguration: is like an OpenML Task
+MEX: `mexcore:Experiment` is like an OpenML Study, but not limited to the sole description.
 
 ### EvaluationMeasure
 Property | Value
@@ -298,7 +299,7 @@ OpenML | Flow
 DMOP | DM-Workflow (i.e., specification)
 OntoDM | 'data mining workflow'
 Exposé | None
-MEX | mexcore:ExperimentConfiguration
+MEX | N/A
 
 See remark above about OpenML and flows
 
