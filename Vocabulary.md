@@ -255,12 +255,12 @@ DM-PatternSet: A pattern set, as opposed to a model which by definition has glob
 ##### OntoDM
 see under Model representation.
 
-### Experiment
+### Study
 Property | Value
 --- | ---
-Description | A collection of run to test a specific hypothesis or learn something.
-Classes | GeneralExperiment, DesignedExperiment, BenchmarkStudy
-Individuals | Specific collections of runs.
+Description | A collection of runs that belong together to do some kind of analysis on its results. This analysis can be general or very specific (e.g. an hypothesis test). Can be linked to files, data, that belong to it.
+Example Classes | BenchmarkStudy
+Individuals | Specific collections of runs
 OpenML | Study?
 DMOP | DM-Experiment (i.e., something that resembles a bundle in PROV, e.g. `prov:Bundle`)
 OntoDM | 
@@ -268,6 +268,9 @@ Exposé | None
 MEX | mexcore:Experiment
 
 Note: Do we need a separate concept for a more general study, a collection of experiments meant for understanding, not always the test a hypothesis...
+
+mexcore:Experiment is like an OpenML Study
+MEX | mexcore:ExperimentConfiguration: is like an OpenML Task
 
 ### EvaluationMeasure
 Property | Value
