@@ -1,4 +1,4 @@
-This page is meant to keep track of how we can automatically export datasets, tasks, algorithms, experiments from OpenML. We have recently added a JSON export function, and we can add another for JSON-DL. This page is meant to define what this JSON-DL export would look like.
+This page is meant to keep track of how we can automatically export datasets, tasks, algorithms, experiments from OpenML. We have recently added a JSON export function, and we can add another for JSON-LD. This page is meant to define what this JSON-LD export would look like.
 
 ## JSON Export
 JSON export is now possible by simply adding '/json' to API calls. When you are logged in in OpenML, you can load the following in the same session:
