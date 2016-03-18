@@ -25,3 +25,4 @@ There are different criteria for the selection of algorithms and for the compari
 For example, when working with prediction of drug activities, the normal criteria often are not suitable. Researchers do not care about the overall performance, but only about the performance regarding the few top predictions.
 
 ##Education
+Using ML Schema for defining learning objects which contain definitions of typical terms in the domain.
