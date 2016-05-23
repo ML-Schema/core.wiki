@@ -1,4 +1,4 @@
-**Minutes from the ML Schema call May 23, 2016 **
+**Minutes from the ML Schema call May 23, 2016**
 
 Decisions:
 * to add a link between Run and HyperParameterSetting to reflect that HyperParameterSetting is an input to Run (OpenML follows similar modeling)
