@@ -1,4 +1,5 @@
 **Minutes from the ML Schema call June 20, 2016**
+
 Decisions:
 We have agreed that it would be good to try to finalize the draft documentation before most of us are gone for holidays.
 We need to make clear in the documentation: What it is for? (maybe link to the goals of our group and use cases), Why? (again look into the goals of the group such as to align existing schemas, to avoid proliferation of very similar resources), And how can ML Schema be used? (Provide examples and how to link to other resources).
