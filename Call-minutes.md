@@ -1,3 +1,13 @@
+**Minutes from the ML Schema call July 4, 2016**
+Actions & plans:
+* Put the schema into the http://www.w3.org/ns/mls workspace so it is dereferenceable
+* Cite LODE tool on the documentation website  
+* Check & update example file (MLSchemaSandbox.ttl) so it is consistent with the documentation file, provide a link for downloading the example?
+* Provide information on what tools to use to open example(s)
+* A plan for position paper / statement paper. Where to publish as a journal paper? (community type of submission). Before that finish and disseminate the draft report.
+* @Larisa works on the second, complementary example (focused more on experiments and studies and provenance) (the first example is focused more on runs)
+
+
 **Minutes from the ML Schema call June 20, 2016**
 
 Decisions:
