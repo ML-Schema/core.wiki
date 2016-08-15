@@ -7,6 +7,7 @@ We will finalize the draft documentation by end August.
 1) Documentation - Introduction:
 * to add the text on the motivation for ML Schema, e.g. to align existing ontologies and schemas, that is why we propose only highlevel, lightweight model
 * to also motivate by the need for reproducible research 
+
 2) Documentation - linking to other resources:
 * to make the first draft  on how the proposed schema is complaint with other resources and can be used together with other ontologies and resources to provide more detailed information, e.g. with: DM/ML ontologies and schemas, PROV
 For both points, the text from WOP2016 paper can be reused. For 2) @Pance will follow?
@@ -22,6 +23,7 @@ For both points, the text from WOP2016 paper can be reused. For 2) @Pance will f
 * cite LODE tool on the documentation website
 * check & update example file (MLSchemaSandbox.ttl) so it is consistent with the documentation file, provide a link for downloading the example?
 * provide information on what tools to use to open example(s)
+
 5) Integrate @Larisa’s example describing Study into the documentation.
 
 
