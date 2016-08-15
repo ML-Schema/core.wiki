@@ -4,6 +4,7 @@ Decisions:
 We will finalize the draft documentation by end August.
 
 @Diego: 
+
 1) Documentation - Introduction:
 * to add the text on the motivation for ML Schema, e.g. to align existing ontologies and schemas, that is why we propose only highlevel, lightweight model
 * to also motivate by the need for reproducible research 
@@ -13,11 +14,14 @@ We will finalize the draft documentation by end August.
 For both points, the text from WOP2016 paper can be reused. For 2) @Pance will follow?
 
 @Joaquin:
+
 3) To better structure Section 2:
 *give a general description of the main concepts, very short with hyperlinks to the full class description. Before showing the figure. 
 *then, make a separate (sub)section, and say from the start that the example is based on an OpenML Run, with hyperlinks to the website with online run description. 
 
+
 @Agnieszka:
+
 4) Integrate missing bits and pieces:
 * put the schema into the http://www.w3.org/ns/mls workspace so it is dereferenceable
 * cite LODE tool on the documentation website
