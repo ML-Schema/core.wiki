@@ -1,3 +1,10 @@
+**Minutes from the ML Schema call September 26, 2016**
+
+Decisions:
+The documentation of the ML Schema finalized within a week, then (after polishing) released to the W3C mailing list before ISWC2016.
+@Agnieszka will integrate last bits and pieces, including the material from @Pance and then asking everybody for proof-reading.
+@Tommaso - to check whether openml2rdf code could be also released shortly. 
+
 **Minutes from the ML Schema call August 15, 2016**
 
 Decisions:
