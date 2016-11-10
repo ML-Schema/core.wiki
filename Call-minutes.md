@@ -1,3 +1,15 @@
+**Minutes from the ML Schema call November 7, 2016**
+
+Decisions with regard to ways to move forward:
+1) good „position” publication, possibly a journal paper in a machine learning journal, proposals where and how (who should be involved) to publish are welcome  
+
+2) use cases: issue a call for use cases and implementations; also collect (possible) use cases among ourselves. They may be identified in our own current and future projects. They will also provide feedback for possible extensions of the schema. 
+Note: some use case types we have identified may be found here [1]. This list may be expanded, but we also need specific use cases falling within some of these types.
+
+
+[1] https://github.com/ML-Schema/core/wiki/UseCases
+ 
+
 **Minutes from the ML Schema call September 26, 2016**
 
 Decisions:
