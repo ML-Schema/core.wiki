@@ -1,3 +1,12 @@
+**Minutes from the ML Schema call November 21, 2016**
+
+Decisions:
+
+1) We will set up the next call around mid January
+2) One major topic of this planned January call will be modeling deep learning 
+3) We will issue call for use cases by then 
+4) There is an initial plan for OpenML hackathon in March which could tackle the topic of modeling deep learning 
+
 **Minutes from the ML Schema call November 7, 2016**
 
 Decisions with regard to ways to move forward:
