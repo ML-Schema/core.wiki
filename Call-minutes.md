@@ -1,3 +1,15 @@
+**Minutes from the ML Schema call April 24, 2017**
+
+Actions:
+* @Agnieszka will ask about planned publication of the WOP 2016 chapter 
+* @Larisa will contact Springer with regard to promote the schema
+* Amazon released a schema https://github.com/awslabs/ml-experiments-schema
+and @Joaquin is in contact with the people involved, and will arrange a call to discuss ML-Schema and Amazon’s schema together with Amazon (tentative date: June 6th)
+* @Joaquin will coordinate with Tommaso further steps regarding application of ML-Schema to Open ML  
+
+
+The next call is May, 8 2017
+
 **Minutes from the ML Schema call November 21, 2016**
 
 Decisions:
