@@ -1,3 +1,24 @@
+**Minutes from the ML Schema call May 8, 2017**
+
+Actions:
+* OpenML use case: 
+a) @Joaquin will meet Tuesday 16 with @Tommaso to push forward calling a script of Tommaso (is not integrated yet to the OpenML platform)
+b) @Agnieszka will check whether there is a mapping of ML Schema to Open ML (should be used both) 
+
+* All: put related papers to the reproducible research Mendeley group created by @Diego   
+* @Agnieszka: will talk about use cases in scientific publishing during ESWC 2017
+* @Agnieszka: to talk to editors of the Semantic Web Journal
+* @Agnieszka: will check possible uses cases related to Research Objects 
+* @Larisa: to contact Data Science journal editors
+
+Suggestions:
+* @Larisa: maybe form an Advisory Board and ask them for endorsement
+* @Diego suggests to setup a deadline for producing a tool for transforming between schemas (till August?), we need tools
+
+
+
+The next call is May, 22 2017
+
 **Minutes from the ML Schema call April 24, 2017**
 
 Actions:
