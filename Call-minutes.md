@@ -1,3 +1,26 @@
+**Minutes from the ML Schema call March 5, 2018**
+
+ACTIONS:
+
+**Journal paper**
+* we will make a shortlist of the journals to consider for publication of the paper on ML-Schema and contact their editors inquiring whether they would be interested in such a paper before submission
+* two submission types to consider: 
+1) position paper: describing our vision
+2) research paper: we discuss the developed mapping and show applications
+We should highlight what are the added values of our alignment, one that was discussed was that it should facilitate exchanging data between applications 
+Withing next two weeks we should have some overview of possibilites (@Larisa and @Joaquin are contacting the editors of selected journals, more could be considered)
+
+**ML-Schema extensions**
+* ML-Schema extensions to consider: deep learning, unsupervised learning, streaming data 
+We should start from deep learning (model ML-Schema deep learning extension). 
+For that, we need to collect requirements, for instance, taking into account: 
+1) Amazon’s schema (focusing on feature provenance) 
+2) the experiments at OpenML (e.g. using Keras, and going deeper into representing models) 
+The next meeting will be devoted to this topic.   
+* @Tommaso - will start a survey on deep learning model exchange
+
+The next call will be on March 19, 2018 5pm CET.
+
 **Minutes from the ML Schema call May 8, 2017**
 
 Actions:
